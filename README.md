@@ -50,7 +50,7 @@
 
 | # | 项目 | 说明 | 状态 |
 |:-:|:-----|:-----|:----:|
-| 01 | **🛒 EzShop 简易商店** | 后台管理系统 + 前台系统，从 0 到 1 的完整电商项目 | ![进行中](https://img.shields.io/badge/🚧_进行中-f59e0b?style=flat-square) |
+| 01 | **🛒 [EzShop 简易商店](https://github.com/Hoshiikunn/EzShop)** | 后台管理系统 + 前台系统，从 0 到 1 的完整电商项目 | ![进行中](https://img.shields.io/badge/🚧_进行中-f59e0b?style=flat-square) |
 | 02 | **⚙️ 自研后台管理系统** | 通用后台管理脚手架，沉淀可复用技术组件 | ![计划中](https://img.shields.io/badge/📋_计划中-3b82f6?style=flat-square) |
 | 03 | **🌐 重构个人网站** | hoshiikunn.cn 全站重构与体验升级 | ![计划中](https://img.shields.io/badge/📋_计划中-3b82f6?style=flat-square) |
 | 04 | **⛏️ Minecraft 插件** | Java 版服务器插件开发 | ![计划中](https://img.shields.io/badge/📋_计划中-3b82f6?style=flat-square) |
